@@ -1,3 +1,5 @@
-Welcome to the xkx2016 wiki!
+欢迎！
 访问一下地址
- http://mail.yahoo.com
+
+http://xkz-15.0fees.us/mh598/1.html
+http://xkz-15.0fees.us/ql428/2.html
