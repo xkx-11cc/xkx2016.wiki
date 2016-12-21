@@ -1,7 +1,9 @@
 欢迎！
 访问以下地址：
 
-FanQiang 工具下载（    http://xkz-15.0fees.us/tools/fg759p.zip    ）直接运行即可，国内的杀毒软件可能报警为病毒，实际不是，可放心使用。
+FanQiang 工具1下载（    http://xkz-15.0fees.us/tools/fg759p.zip    ）
+FanQiang 工具2下载（    http://xkz-15.0fees.us/tools/u1603.zip    ） 
+直接运行即可，国内的杀毒软件可能报警为病毒，实际不是，可放心使用。
 
 
 
