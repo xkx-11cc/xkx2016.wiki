@@ -7,6 +7,8 @@ FanQiang 工具2下载（    http://xkz-15.0fees.us/tools/U1603.zip    ）
 
 直接运行即可，国内的杀毒软件可能报警为病毒，实际不是，可放心使用。
 
+9ping GCD 电子书下载（    http://xkz-15.0fees.us/doc/9ping.zip    ）
+
 
 
 
