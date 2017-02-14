@@ -1,7 +1,7 @@
 欢迎！
 访问以下地址：
 
-FanQiang 工具1下载（    http://xkz-15.0fees.us/tools/fg759p.zip    ）
+FanQiang 工具1下载（    http://xkz-15.0fees.us/tools/fg760p.zip    ）
 
 FanQiang 工具2下载（    http://xkz-15.0fees.us/tools/U1603.zip    ） 
 
