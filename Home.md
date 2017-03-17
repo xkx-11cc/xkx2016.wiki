@@ -17,10 +17,20 @@ FanQiang 工具2下载（    http://xkz-15.0fees.us/tools/U1603.zip    ）
 
 
 
+（2月17日更新，明慧周报与清流）
+
+
+http://xkz-15.0fees.us/mh632/1.html
+
+
+http://xkz-15.0fees.us/ql462/2.html
+
+-----------------------------------------------------------------
+
 （2月11日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh31/1.html
+http://xkz-15.0fees.us/mh631/1.html
 
 
 http://xkz-15.0fees.us/ql461/2.html
@@ -31,7 +41,7 @@ http://xkz-15.0fees.us/ql461/2.html
 （2月3日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh30/1.html
+http://xkz-15.0fees.us/mh630/1.html
 
 
 http://xkz-15.0fees.us/ql460/2.html
@@ -66,17 +76,6 @@ http://xkz-15.0fees.us/mh627/1.html
 
 
 http://xkz-15.0fees.us/ql457/2.html
-
------------------------------------------------------------------
-
-
-（2月06日更新，明慧周报与清流）
-
-
-http://xkz-15.0fees.us/mh626/1.html
-
-
-http://xkz-15.0fees.us/ql456/2.html
 
 -----------------------------------------------------------------
 
