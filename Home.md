@@ -20,20 +20,20 @@ FanQiang 工具2下载（    http://xkz-15.0fees.us/tools/U1603.zip    ）
 （2月17日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh632/1.html
+https://xkz-15.0fees.us/mh632/1.html
 
 
-http://xkz-15.0fees.us/ql462/2.html
+https://xkz-15.0fees.us/ql462/2.html
 
 -----------------------------------------------------------------
 
 （2月11日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh631/1.html
+https://xkz-15.0fees.us/mh631/1.html
 
 
-http://xkz-15.0fees.us/ql461/2.html
+https://xkz-15.0fees.us/ql461/2.html
 
 -----------------------------------------------------------------
 
@@ -41,30 +41,30 @@ http://xkz-15.0fees.us/ql461/2.html
 （2月3日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh630/1.html
+https://xkz-15.0fees.us/mh630/1.html
 
 
-http://xkz-15.0fees.us/ql460/2.html
+https://xkz-15.0fees.us/ql460/2.html
 
 -----------------------------------------------------------------
 
 （2月24日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh629/1.html
+https://xkz-15.0fees.us/mh629/1.html
 
 
-http://xkz-15.0fees.us/ql459/2.html
+https://xkz-15.0fees.us/ql459/2.html
 
 -----------------------------------------------------------------
 
 （2月17日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh628/1.html
+https://xkz-15.0fees.us/mh628/1.html
 
 
-http://xkz-15.0fees.us/ql458/2.html
+https://xkz-15.0fees.us/ql458/2.html
 
 -----------------------------------------------------------------
 
@@ -72,10 +72,10 @@ http://xkz-15.0fees.us/ql458/2.html
 （2月10日更新，明慧周报与清流）
 
 
-http://xkz-15.0fees.us/mh627/1.html
+https://xkz-15.0fees.us/mh627/1.html
 
 
-http://xkz-15.0fees.us/ql457/2.html
+https://xkz-15.0fees.us/ql457/2.html
 
 -----------------------------------------------------------------
 
