@@ -1,6 +1,8 @@
 欢迎！
 访问以下地址：
 
+固定翻墙地址：  https://bit.ly/fqw123         https://git.io/free
+
 FanQiang 工具1下载（    http://xkh-11cc.0fees.us/tools/fg760p.zip    ）
 
 FanQiang 工具2下载（    http://xkh-11cc.0fees.us/tools/U1603.zip    ） 
@@ -13,7 +15,7 @@ FanQiang 工具2下载（    http://xkh-11cc.0fees.us/tools/U1603.zip    ）
 
 为何3Tui那么重要？,请看电子书（   http://xkh-11cc.0fees.us/doc/st.zip   ）
 
-固定翻墙地址：  https://bit.ly/fqw123         https://git.io/free
+
 
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
