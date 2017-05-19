@@ -16,6 +16,14 @@ FanQiang 工具2下载（ http://xkx-aa11aa.0fees.us/doc/U1603.zip ）
 
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
+（5月19日更新，明慧周报与清流，请下载浏览）
+
+http://xkx-aa11aa.0fees.us/doc/MHZB_641_pdf.zip
+
+http://xkx-aa11aa.0fees.us/doc/zjweekly20170518ql471_pdf.zip
+
+--------------------------------------------------------------
+
 （5月14日更新，明慧周报与清流，请下载浏览）
 
 http://xkx-aa11aa.0fees.us/doc/MHZB_640_pdf.zip
